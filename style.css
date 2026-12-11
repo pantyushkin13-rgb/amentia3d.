@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Oswald', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ===== ПК (базовые стили) ===== */
+
+.header {
+    padding: 40px 60px;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.studio-block {
+    display: flex;
+    flex-direction: column;
+}
+
+.Studio {
+    font-size: 70px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #1a1a1a;
+    padding: 0 0 0 100px;
+}
+
+.Studio-tagline {
+    font-size: 30px;
+    color: #555;
+    margin-top: 8px;
+    padding: 0 0 0 100px;
+}
+
+.Image1 img {
+    width: 700px;
+    max-width: 100%;
+    height: auto;
+    padding-right: 150px;
+}
+
+.main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px 80px;
+}
+
+/* Новогодний баннер */
+.promo {
+    background: linear-gradient(135deg, #1c8a43, #0f5c2e);   /* зелёный градиент под ёлку */
+    color: white;
+    text-align: center;
+    border-radius: 12px;
+    padding: 18px 30px;
+    margin-top: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.promo__text {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.main__katalog {
+    font-size: 50px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.main__ul {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;          /* 8 карточек сами лягут в два ряда по 4 */
+    gap: 80px;
+    list-style: none;
+    padding-top: 80px;
+}
+
+.main__ul__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 220px;
+}
+
+.main__ul__image {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.main__ul__caption {
+    font-size: 30px;
+    font-weight: 700;
+    color: #000;
+}
+
+.order-btn {
+    display: block;
+    width: fit-content;
+    margin: 40px auto 0;
+    background-color: orange;
+    color: white;
+    font-size: 40px;
+    padding: 10px 40px;
+    border-radius: 10px;
+    transition: background-color 0.3s ease; /* плавный переход цвета */
+}
+
+.order-btn:hover {
+    background-color: #ffcc80; /* светло‑оранжевый — чуть светлее обычного orange */
+}
+
+/* ===== Планшет (до 1200px) ===== */
+
+@media (max-width: 1200px) {
+    .header {
+        padding: 30px 40px;
+    }
+
+    .Studio {
+        font-size: 48px;
+    }
+
+    .Studio-tagline {
+        font-size: 22px;
+    }
+
+    .Image1 img {
+        width: 450px;
+    }
+
+    .promo__text {
+        font-size: 20px;
+    }
+
+    .main__ul {
+        gap: 40px;
+        padding-top: 60px;
+    }
+
+    .main__ul__item {
+        width: 200px;
+    }
+
+    .main__ul__image {
+        width: 170px;
+        height: 170px;
+    }
+
+    .main__ul__caption {
+        font-size: 26px;
+    }
+}
+
+/* ===== Телефон (до 768px) ===== */
+
+@media (max-width: 768px) {
+    .header {
+        padding: 20px 15px;
+    }
+
+    .header__nav {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .Image1 {
+        order: -1;
+        margin-top: 0;
+    }
+
+    .Image1 img {
+        width: 140px;
+    }
+
+    .Studio {
+        font-size: 26px;
+        letter-spacing: 1px;
+    }
+
+    .Studio-tagline {
+        font-size: 15px;
+    }
+
+    .main {
+        padding: 0 15px 50px;
+    }
+
+    .promo {
+        margin-top: 15px;
+        padding: 14px 16px;
+    }
+
+    .promo__text {
+        font-size: 16px;
+    }
+
+    .main__katalog {
+        font-size: 28px;
+        padding-top: 25px;
+    }
+
+    .main__ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 15px;
+        padding-top: 25px;
+    }
+
+    .main__ul__item {
+        width: auto;
+    }
+
+    .main__ul__image {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 10px;
+    }
+
+    .main__ul__caption {
+        font-size: 17px;
+    }
+
+    .order-btn {
+        font-size: 22px;
+        padding: 12px 35px;
+        margin-top: 35px;
+    }
+}
+
+/* ===== Маленький телефон (до 400px) ===== */
+
+@media (max-width: 400px) {
+    .Studio {
+        font-size: 22px;
+    }
+
+    .Studio-tagline {
+        font-size: 12px;
+    }
+
+    .Image1 img {
+        width: 120px;
+    }
+
+    .promo__text {
+        font-size: 14px;
+    }
+
+    .main__ul__image {
+        width: 85px;
+        height: 85px;
+    }
+
+    .main__ul__caption {
+        font-size: 15px;
+    }
+}
+
